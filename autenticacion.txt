@@ -1,0 +1,11 @@
+El login en una aplicación permite identificar a un usuario antes de darle acceso a ciertas funciones.
+
+Mediante el login, el sistema verifica que la persona sea quien dice ser y le asigna permisos según su rol.
+
+Algunas rutas deben estar protegidas porque pueden contener información privada o permitir acciones administrativas.
+
+Esto ayuda a evitar que usuarios no autorizados modifiquen datos o accedan a funciones restringidas.
+
+También protege la integridad de la plataforma y la información de la comunidad.
+
+No se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, tokens, claves de API ni otros datos sensibles.
